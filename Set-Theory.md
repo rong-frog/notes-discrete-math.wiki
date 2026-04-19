@@ -16,7 +16,7 @@ A  = {x ∈ **N** | x is odd}: Set A is a set of all natural numbers that are od
 
 A ⊆ B: Set A is a subset of set B.
 
-## Set
+# Set
 
 A set is an unordered collection of objects, called elements of members of the set.
 
@@ -26,7 +26,7 @@ A set is an unordered collection of unique or distinct objects.
 
 {a, w} = {w, a} = {a, a, w}
 
-## Sets of numbers
+# Sets of numbers
 
 Set of natural numbers, **N** = {1, 2, 3, ...}
 
@@ -41,7 +41,8 @@ Set of real numbers, **R**
 N ⊆ Z ⊆ Q ⊆ R
 
 Set of complex numbers, **C**
-## Axiom of extensionality
+
+# Axiom of extensionality
 
 A set is determined by what its elements are, not the order in which they might be listed, or the fact that some elements might be listed more than once.
 
@@ -61,7 +62,8 @@ Set of things in my bag
 - Set-builder notation
 	- Bag = {x | x is in my bag}
 	- Bag is a set of items such that each item is in my bag.
-## Set-builder notation
+
+# Set-builder notation
 
 {x | x = y} means the set ({}) of "x"s such that (|) the "x"s have the value of "y".
 
@@ -69,7 +71,7 @@ Set of things in my bag
 
 {x ∈ A | x < 0} means the set within set of real numbers such that the values are negative.
 
-## Types of sets
+# Types of sets
 
 Universal set (U) contains everything.
 
@@ -82,7 +84,8 @@ Finite set contains a finite number of elements. {1, 2, 3}
 Infinite set contains an infinite number of elements. {1, 2, 3, ...}
 
 Subset (⊆) is a set that contains part of another set.
-## Cardinality of set
+
+# Cardinality of set
 
 if A = {}, then n(A) = |A| = 0.
 
@@ -91,7 +94,8 @@ if A = {1, 2, 3}, then n(A) = |A| = 3.
 if A = {1, 1, 1}, then n(A) = |A| = 1. Count only distinct elements.
 
 Let S be a set. If there are exactly n distinct elements in S where n is a nonnegative integer, we say that S is a _finite set_ and that n is the _cardinality_ of S. The cardinality of S is denoted by |S|.
-## Equivalent set
+
+# Equivalent set
 
 if A = {1, 2, 3}
 if B = {a, b, c, c, c, c}
