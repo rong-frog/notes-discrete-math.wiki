@@ -1,4 +1,4 @@
-## Symbols
+# Symbols
 
 A = {x, y}: Set A contains elements x and y.
 
