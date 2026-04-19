@@ -1,5 +1,5 @@
-* [[Set Theory]]
-* [[Functions]]
+- [[Set Theory]]
+- [[Functions]]
 - [[Propositional Logic]]
 - [[Predicate Logic]]
 - [[Boolean Algebra]]
